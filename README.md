@@ -1,4 +1,4 @@
-## Project Structure
+### Project Structure
 
 The repository contains three projects completed during the CodSoft internship:
 
